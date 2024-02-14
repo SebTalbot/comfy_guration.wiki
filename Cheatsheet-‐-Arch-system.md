@@ -8,7 +8,9 @@ System logs
 
 `journalctl -p 3 -xb`
 
-Update packages, must look at arch's [homepage](https://archlinux.org/)
+Update packages, must look at arch's [homepage](https://archlinux.org/) and [forum](https://bbs.archlinux.org/) to be safer.
+
+`paru -Syu`
 
 Clear package manager cache
 
