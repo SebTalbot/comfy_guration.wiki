@@ -1,27 +1,32 @@
 ## Basic Arch Maintenance
 
 Systemd failed services logs
-
-`systemctl --failed`
+```fish
+systemctl --failed
+```
 
 System logs
-
-`journalctl -p 3 -xb`
+```fish
+journalctl -p 3 -xb
+```
 
 Update packages, must look at arch's [homepage](https://archlinux.org/) and [forum](https://bbs.archlinux.org/) to be safer.
-
-`paru -Syu`
+```fish
+paru -Syu
+```
 
 Clear package manager cache
-
-`paru -Sc`
+```fish
+paru -Sc
+```
 
 Remove unneeded dependencies
-
-`paru -c`
+```fish
+paru -c
+```
 
 Should look into these folders are needlessly too big
-```
+```fish
 ~/.cache
 ~/.config
 /var/log/journal
@@ -30,15 +35,23 @@ Should look into these folders are needlessly too big
 ## Pacman
 
 List orphan packages
-
-`pacman -Qtdq`
+```
+pacman -Qtdq
+```
 
 Remove package
-
-`pacman -Rns`
+```fish
+pacman -Rns
+```
 
 ## Other / To be sorted
 
 Disk usage
+```fish
+du -sh
+```
 
-`du -sh`
+System timer jobs
+```fish
+systemctl list-timers
+```
