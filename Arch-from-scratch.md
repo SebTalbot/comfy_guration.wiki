@@ -21,11 +21,20 @@ Additional packages: `neovim` `git` `curl`
 
 - $ `nmcli device wifi connect {{network name}} password {{password}}`
 
-## placeholde
+## placeholder name
 
 pacman color
-`sudo nvim /etm/pacman.conf` and uncomment `Color`
+```fish
+sudoedit /etm/pacman.conf
+```
+and uncomment `Color`
 
-## Install minimal script
+paru order
+```fish
+sudoedit /etm/paru.conf
+```
+and uncomment `BottomUp`
 
-- $ `curl https://raw.githubusercontent.com/SebTalbot/comfy_guration/master/installer/common_pkglist > pkglist.txt`
+## Install minimal dependencies to clone this repo
+
+- $ `curl https://raw.githubusercontent.com/SebTalbot/comfy_guration/master/installer/minimal | sh`
