@@ -56,16 +56,6 @@ System timer jobs
 systemctl list-timers
 ```
 
-Generate installed packages list (pacman)
-```fish
-pacman -Qqen > pkglist.txt
-```
-
-Install from list (pacman)
-```fish
-pacman -S - < pkglist.txt
-```
-
 Output pacman's packages list
 ```fish
 pacman -Qqen > pkglist.txt
