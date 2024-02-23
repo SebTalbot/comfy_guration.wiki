@@ -15,4 +15,17 @@ Connect to the network:
 
 ## Archinstall
 
-Additional packages: `neovim` `git` 
+Additional packages: `neovim` `git` `curl`
+
+## Connect to wifi post archinstall (network manager)
+
+- $ `nmcli device wifi connect {{network name}} password {{password}}`
+
+## placeholde
+
+pacman color
+`sudo nvim /etm/pacman.conf` and uncomment `Color`
+
+## Install minimal script
+
+- $ `curl https://raw.githubusercontent.com/SebTalbot/comfy_guration/master/installer/common_pkglist > pkglist.txt`
