@@ -44,6 +44,16 @@ Remove package
 pacman -Rns
 ```
 
+Output package list
+```fish
+pacman -Qqen > pkglist.txt
+```
+
+Install from a package list
+```fish
+pacman -S - < pkglist.txt
+```
+
 ## Other / To be sorted
 
 Disk usage
@@ -54,14 +64,4 @@ du -sh
 System timer jobs
 ```fish
 systemctl list-timers
-```
-
-Output pacman's packages list
-```fish
-pacman -Qqen > pkglist.txt
-```
-
-Install from a packages list
-```fish
-pacman -S - < pkglist.txt
 ```
