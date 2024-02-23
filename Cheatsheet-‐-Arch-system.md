@@ -65,3 +65,13 @@ Install from list (pacman)
 ```fish
 pacman -S - < pkglist.txt
 ```
+
+Output pacman's packages list
+```fish
+pacman -Qqen > pkglist.txt
+```
+
+Install from a packages list
+```fish
+pacman -S - < pkglist.txt
+```
