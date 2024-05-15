@@ -25,13 +25,13 @@ Additional packages: `neovim` `git` `curl`
 
 pacman color
 ```fish
-sudoedit /etm/pacman.conf
+sudoedit /etc/pacman.conf
 ```
 and uncomment `Color`
 
 paru order
 ```fish
-sudoedit /etm/paru.conf
+sudoedit /etc/paru.conf
 ```
 and uncomment `BottomUp`
 
