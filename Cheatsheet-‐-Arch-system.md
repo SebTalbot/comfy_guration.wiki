@@ -1,4 +1,5 @@
 ## Basic Arch Maintenance
+Snapshot manager: `timeshift`
 
 Systemd failed services logs
 ```fish
