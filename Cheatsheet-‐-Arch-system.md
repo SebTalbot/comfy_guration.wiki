@@ -66,3 +66,8 @@ System timer jobs
 ```fish
 systemctl list-timers
 ```
+
+Output keyboard event
+```fish
+xev -event keyboard
+```
