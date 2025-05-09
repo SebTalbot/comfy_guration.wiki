@@ -26,6 +26,11 @@ Remove unneeded dependencies
 paru -c
 ```
 
+Package information
+```fish
+paru -Qi
+```
+
 Should look into these folders are needlessly too big
 ```fish
 ~/.cache
