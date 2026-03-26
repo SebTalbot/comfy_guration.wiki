@@ -40,6 +40,11 @@ Should look into these folders are needlessly too big
 
 ## Pacman
 
+Update keys (usefull if corrupted)
+```fish
+pacman -Sy archlinux-keyring
+```
+
 List orphan packages
 ```
 pacman -Qtdq
