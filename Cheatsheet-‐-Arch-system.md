@@ -40,7 +40,7 @@ Should look into these folders are needlessly too big
 
 ## Pacman
 
-Update keys (usefull if corrupted)
+Update keys (useful if corrupted)
 ```fish
 pacman -Sy archlinux-keyring
 ```
